@@ -1,0 +1,22 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #0f2a5c;
+  color: #f8fafc;
+  text-align: center;
+}
+
+div {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 24px;
+  background-color: #fff;
+  color: #172033;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+a {
+  color: #b9dcff;
+}
